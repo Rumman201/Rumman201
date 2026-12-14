@@ -5,11 +5,17 @@
 <p align="center">
   <a href="#featured-work"><strong>Featured work</strong></a> &nbsp; · &nbsp;
   <a href="#bangla-computer-vision"><strong>Bangla computer vision</strong></a> &nbsp; · &nbsp;
-  <a href="#more-projects"><strong>More projects</strong></a> &nbsp; · &nbsp;
+  <a href="#github-activity"><strong>GitHub activity</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/Rumman201?tab=repositories"><strong>All repositories ↗</strong></a>
 </p>
 
-I’m interested in how software helps people make decisions when information is incomplete. In **Fomo**, that means keeping a forecast available offline. In **Used Car Price Prediction**, it means showing buyers how much a price estimate might vary.
+I’m **Rumman**. I build Android apps that work offline, web tools for coordinating services, and machine learning models that read Bangla handwriting and recognize hand signs.
+
+## My tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,androidstudio,firebase,python,pytorch,opencv,sklearn,fastapi,php,js,html,css,git,docker&amp;theme=dark" width="100%" alt="Java, Android Studio, Firebase, Python, PyTorch, OpenCV, scikit-learn, FastAPI, PHP, JavaScript, HTML, CSS, Git and Docker">
+</p>
 
 ## Featured work
 
@@ -66,13 +72,25 @@ Pet owners can shortlist animals, apply for adoption, shop for supplies and book
 
 ## Bangla computer vision
 
-- **[Sign detection](https://github.com/Rumman201/CSE299-Sign-Language-Detection)** · A YOLOv5 experiment that locates and labels individual hand signs in images. The [training notebook](https://github.com/Rumman201/CSE299-Sign-Language-Detection/blob/main/notebooks/training.ipynb) and [evaluation plots](https://github.com/Rumman201/CSE299-Sign-Language-Detection/blob/main/Metrics.png) document the experiment.
-- **[Handwriting recognition](https://github.com/Rumman201/OCR-Text-Recognition)** · A PyTorch adaptation of [Ayan Ghosh’s Bangla OCR work](https://github.com/ayan-cs/bangla-ocr-transformer). A ResNet encoder reads the page image and a Transformer decoder generates the transcription one character at a time.
+- **[Sign detection](https://github.com/Rumman201/CSE299-Sign-Language-Detection)** · I use YOLOv5 to locate and label individual hand signs in images. My [training notebook](https://github.com/Rumman201/CSE299-Sign-Language-Detection/blob/main/notebooks/training.ipynb) and [evaluation plots](https://github.com/Rumman201/CSE299-Sign-Language-Detection/blob/main/Metrics.png) document the experiment.
+- **[Handwriting recognition](https://github.com/Rumman201/OCR-Text-Recognition)** · I use PyTorch to turn handwritten Bangla pages into text. A ResNet encoder reads the scanned page and a Transformer decoder predicts one character at a time.
 
 ## More projects
 
-**[CalcKit](https://github.com/Rumman201/CalcKit)** · An Android calculator with scientific functions, history and unit conversion. This version builds on [Tamim Shadman’s original project](https://github.com/tamim-shadman/CalcKit) with fixes for decimal comparisons in the [test suite](https://github.com/Rumman201/CalcKit/blob/main/Android-Calculator/app/src/test/java/com/tamim/calculator/CalculatorTest.java) and Android audio feedback.
+**[CalcKit](https://github.com/Rumman201/CalcKit)** · An Android calculator with scientific functions, history and unit conversion. I updated decimal comparisons in the [test suite](https://github.com/Rumman201/CalcKit/blob/main/Android-Calculator/app/src/test/java/com/tamim/calculator/CalculatorTest.java) and fixed the click sound in the Android app.
 
 **[Fruit Burst](https://github.com/Rumman201/fruit-assignment)** · A storefront prototype built with Tailwind CSS, daisyUI and JavaScript, with a product catalog and delivery guide.
 
 **Frontend studies** &nbsp; [G3 Architects](https://github.com/Rumman201/g3-architects-website) · [Gamer](https://github.com/Rumman201/gamer-assignment) · [Flower Shop](https://github.com/Rumman201/assignment-flower) · [Portfolio template](https://github.com/Rumman201/web-developer-portfolio)
+
+## GitHub activity
+
+<p align="center">
+  <img src="./assets/stats.svg" width="100%" alt="My GitHub activity, top languages by repository count, and current and longest contribution streaks">
+</p>
+
+<p align="center">
+  <img src="./assets/snake.svg" width="100%" alt="A snake follows the active days on my GitHub contribution calendar">
+</p>
+
+<p align="center"><sub>Based on my public GitHub activity · <a href="https://github.com/Rumman201/Rumman201/actions/workflows/activity.yml">Daily refresh</a></sub></p>

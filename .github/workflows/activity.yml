@@ -1,0 +1,35 @@
+name: Refresh public activity graphics
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/activity.py"
+      - ".github/workflows/activity.yml"
+  schedule:
+    - cron: '23 17 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-graphics
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'Rumman201/Rumman201' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render public statistics and contribution snake
+        run: python3 scripts/activity.py
+      - name: Update generated assets
+        run: |
+          git add -- assets/stats.svg assets/snake.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh contribution calendar and GitHub statistics"
+          git push origin HEAD:main
