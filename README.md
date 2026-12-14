@@ -1,73 +1,20 @@
-<div align="center">
+# Md Hasanul Haque Rumman
 
-# Hi there, I'm Rumman 👋
-### Md Hasanul Haque Rumman
+I work on Android apps, web experiences and machine learning projects. My projects here explore how software handles everyday constraints, from patchy connectivity to incomplete data.
 
-**Building ideas into software. Exploring what's possible.**
+## Selected work
 
-Projects, experiments, and lessons from an evolving development journey.
+| Project | What to explore | Tools |
+| --- | --- | --- |
+| [Relief Distribution](https://github.com/Rumman201/Relief-Distribution) | How people request supplies and distributors coordinate deliveries on a map | Android, Firebase, Google Maps |
+| [Fomo](https://github.com/Rumman201/Fomo-APP) | How a weather forecast moves from local storage to the screen when connectivity changes | Java, Room, Android |
+| [Fruit Burst](https://github.com/Rumman201/fruit-assignment) | How a storefront connects its catalog, delivery guide and product pages | Tailwind CSS, daisyUI, JavaScript |
 
-[![GitHub](https://img.shields.io/badge/GitHub-Rumman201-181717?style=for-the-badge&logo=github)](https://github.com/Rumman201)
-[![Explore my work](https://img.shields.io/badge/Explore-My_Projects-2563EB?style=for-the-badge&logo=github)](https://github.com/Rumman201?tab=repositories)
+## Web design studies
 
-</div>
+- [G3 Architects](https://github.com/Rumman201/g3-architects-website) pairs a team photo grid with a studio overview.
+- [Gamer](https://github.com/Rumman201/gamer-assignment) explores artwork, video previews and category navigation.
+- [Flower Shop](https://github.com/Rumman201/assignment-flower) uses product photography to highlight seasonal offers.
+- [Developer portfolio](https://github.com/Rumman201/web-developer-portfolio) is a sample résumé and contact layout.
 
----
-
-## 💫 About Me
-
-I'm **Rumman**, a developer who enjoys turning ideas into working projects and learning along the way. This space brings together my applications, websites, practice projects, and experiments as I explore different areas of software development.
-
-- 🛠️ **Build:** practical applications, creative ideas, and projects that solve problems.
-- 🧭 **Explore:** different technologies, approaches, and domains without limiting the journey to one stack.
-- 🌱 **Improve:** one project, one challenge, and one lesson at a time.
-- 🤝 **Connect:** exchange ideas, learn together, and collaborate on interesting work.
-
-> Curiosity drives the ideas. Building turns them into experience.
-
-## 🧰 Technologies & Tools
-
-A snapshot of technologies represented in my public work — with more to come as the projects evolve.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge" alt="Java" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
-
-## 🚀 Selected Projects
-
-A few examples from my repositories. The collection will continue to grow across different technologies and project types.
-
-| Project | Area | Explore |
-| :--- | :--- | :--- |
-| **Relief Distribution** | Java application | [Repository](https://github.com/Rumman201/Relief-Distribution) |
-| **Fomo App** | Java application | [Repository](https://github.com/Rumman201/Fomo-APP) |
-| **Web Developer Portfolio** | Web development | [Repository](https://github.com/Rumman201/web-developer-portfolio) |
-| **Fruit Assignment** | Website project | [Repository](https://github.com/Rumman201/fruit-assignment) |
-| **Gamer Assignment** | Website project | [Repository](https://github.com/Rumman201/gamer-assignment) |
-| **G3 Architects Website** | Website project | [Repository](https://github.com/Rumman201/g3-architects-website) |
-
-<div align="center">
-
-**[Browse all projects →](https://github.com/Rumman201?tab=repositories)**
-
-</div>
-
-## 🌱 The Journey
-
-Every repository is part of the process: trying an idea, understanding a tool, solving a challenge, or refining a previous attempt. As my interests develop, you'll find new types of projects and different approaches here.
-
-## 🤝 Let's Connect
-
-Have an interesting idea, useful feedback, or a project to explore together? Find me on **[GitHub @Rumman201](https://github.com/Rumman201)**.
-
----
-
-<div align="center">
-
-**Build • Learn • Explore • Repeat**
-
-Thanks for visiting — take a look around! ✨
-
-</div>
+[Browse all repositories](https://github.com/Rumman201?tab=repositories)
