@@ -1,20 +1,78 @@
-# Md Hasanul Haque Rumman
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Hi, I’m Rumman. I build Android apps, machine learning models and web applications.">
+</p>
 
-I work on Android apps, web experiences and machine learning projects. My projects here explore how software handles everyday constraints, from patchy connectivity to incomplete data.
+<p align="center">
+  <a href="#featured-work"><strong>Featured work</strong></a> &nbsp; · &nbsp;
+  <a href="#bangla-computer-vision"><strong>Bangla computer vision</strong></a> &nbsp; · &nbsp;
+  <a href="#more-projects"><strong>More projects</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Rumman201?tab=repositories"><strong>All repositories ↗</strong></a>
+</p>
 
-## Selected work
+I’m interested in how software helps people make decisions when information is incomplete. In **Fomo**, that means keeping a forecast available offline. In **Used Car Price Prediction**, it means showing buyers how much a price estimate might vary.
 
-| Project | What to explore | Tools |
-| --- | --- | --- |
-| [Relief Distribution](https://github.com/Rumman201/Relief-Distribution) | How people request supplies and distributors coordinate deliveries on a map | Android, Firebase, Google Maps |
-| [Fomo](https://github.com/Rumman201/Fomo-APP) | How a weather forecast moves from local storage to the screen when connectivity changes | Java, Room, Android |
-| [Fruit Burst](https://github.com/Rumman201/fruit-assignment) | How a storefront connects its catalog, delivery guide and product pages | Tailwind CSS, daisyUI, JavaScript |
+## Featured work
 
-## Web design studies
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- [G3 Architects](https://github.com/Rumman201/g3-architects-website) pairs a team photo grid with a studio overview.
-- [Gamer](https://github.com/Rumman201/gamer-assignment) explores artwork, video previews and category navigation.
-- [Flower Shop](https://github.com/Rumman201/assignment-flower) uses product photography to highlight seasonal offers.
-- [Developer portfolio](https://github.com/Rumman201/web-developer-portfolio) is a sample résumé and contact layout.
+### [Relief Distribution](https://github.com/Rumman201/Relief-Distribution)
 
-[Browse all repositories](https://github.com/Rumman201?tab=repositories)
+People can request essentials and find nearby relief hubs on a map. Distributors can review incoming requests and share delivery locations.
+
+**Android · Firebase · Google Maps**
+
+[Database design](https://github.com/Rumman201/Relief-Distribution/blob/main/DATABASE_STRUCTURE.md) · [Cloud Functions](https://github.com/Rumman201/Relief-Distribution/tree/main/functions)
+
+</td>
+<td width="50%" valign="top">
+
+### [Used Car Price Prediction](https://github.com/Rumman201/UsedCarPrediction)
+
+The API returns an estimate and an 80% prediction interval. The model’s mean absolute error was **₹1.12 lakh** on held-out Indian listings from 2019–2020.
+
+**Python · LightGBM · FastAPI · Streamlit**
+
+[Model evaluation](https://github.com/Rumman201/UsedCarPrediction/blob/main/reports/metrics.json) · [API tests](https://github.com/Rumman201/UsedCarPrediction/blob/main/tests/test_models_and_api.py)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Fomo Weather](https://github.com/Rumman201/Fomo-APP)
+
+Fomo stores forecasts in Room. When you revisit a city, the app can show saved conditions while it checks for updates.
+
+**Java · Android · Room**
+
+[Forecast data flow](https://github.com/Rumman201/Fomo-APP/blob/main/app/src/main/java/com/example/fomo/data/repository/OfflineFirstWeatherRepository.java) · [Tests](https://github.com/Rumman201/Fomo-APP/tree/main/app/src/test)
+
+</td>
+<td width="50%" valign="top">
+
+### [PetBondhu](https://github.com/Rumman201/Pet-Shop-Web)
+
+Pet owners can shortlist animals, apply for adoption, shop for supplies and book veterinary visits. Staff can review requests and manage appointments.
+
+**PHP · MariaDB · JavaScript**
+
+[Adoption logic](https://github.com/Rumman201/Pet-Shop-Web/blob/main/src/Adoption.php) · [Schema migrations](https://github.com/Rumman201/Pet-Shop-Web/tree/main/migrations)
+
+</td>
+</tr>
+</table>
+
+## Bangla computer vision
+
+- **[Sign detection](https://github.com/Rumman201/CSE299-Sign-Language-Detection)** · A YOLOv5 experiment that locates and labels individual hand signs in images. The [training notebook](https://github.com/Rumman201/CSE299-Sign-Language-Detection/blob/main/notebooks/training.ipynb) and [evaluation plots](https://github.com/Rumman201/CSE299-Sign-Language-Detection/blob/main/Metrics.png) document the experiment.
+- **[Handwriting recognition](https://github.com/Rumman201/OCR-Text-Recognition)** · A PyTorch adaptation of [Ayan Ghosh’s Bangla OCR work](https://github.com/ayan-cs/bangla-ocr-transformer). A ResNet encoder reads the page image and a Transformer decoder generates the transcription one character at a time.
+
+## More projects
+
+**[CalcKit](https://github.com/Rumman201/CalcKit)** · An Android calculator with scientific functions, history and unit conversion. This version builds on [Tamim Shadman’s original project](https://github.com/tamim-shadman/CalcKit) with fixes for decimal comparisons in the [test suite](https://github.com/Rumman201/CalcKit/blob/main/Android-Calculator/app/src/test/java/com/tamim/calculator/CalculatorTest.java) and Android audio feedback.
+
+**[Fruit Burst](https://github.com/Rumman201/fruit-assignment)** · A storefront prototype built with Tailwind CSS, daisyUI and JavaScript, with a product catalog and delivery guide.
+
+**Frontend studies** &nbsp; [G3 Architects](https://github.com/Rumman201/g3-architects-website) · [Gamer](https://github.com/Rumman201/gamer-assignment) · [Flower Shop](https://github.com/Rumman201/assignment-flower) · [Portfolio template](https://github.com/Rumman201/web-developer-portfolio)

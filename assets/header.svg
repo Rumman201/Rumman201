@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="246" viewBox="0 0 1080 246" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I’m Rumman</title>
+  <desc id="desc">Android development, machine learning and web applications. Fine blue and turquoise contour lines form a wave on a midnight background.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".35">
+      <stop stop-color="#0a1429"/><stop offset=".58" stop-color="#102749"/><stop offset="1" stop-color="#07384b"/>
+    </linearGradient>
+    <linearGradient id="line" x2="1" y2="0">
+      <stop stop-color="#89b3ff" stop-opacity=".08"/><stop offset=".45" stop-color="#5b9bff" stop-opacity=".35"/><stop offset=".8" stop-color="#58f2db"/><stop offset="1" stop-color="#49c4fd" stop-opacity=".5"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1" fill="#b2deff" opacity=".20"/></pattern>
+    <clipPath id="edge"><rect width="1080" height="246" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1080" height="246" fill="url(#bg)"/>
+    <rect x="610" width="470" height="246" fill="url(#dots)"/>
+    <g fill="none" stroke="url(#line)" stroke-width="1.3">
+    <path d="M-20 218 C240 158 440 310 663 168 S920 -105 1120 50"/>
+    <path d="M-20 220 C240 162 440 307 663 170 S920 -98 1120 56"/>
+    <path d="M-20 222 C240 166 440 304 663 172 S920 -91 1120 62"/>
+    <path d="M-20 224 C240 170 440 301 663 174 S920 -84 1120 68"/>
+    <path d="M-20 226 C240 174 440 298 663 176 S920 -77 1120 74"/>
+    <path d="M-20 228 C240 178 440 295 663 178 S920 -70 1120 80"/>
+    <path d="M-20 230 C240 182 440 292 663 180 S920 -63 1120 86"/>
+    <path d="M-20 232 C240 186 440 289 663 182 S920 -56 1120 92"/>
+    <path d="M-20 234 C240 190 440 286 663 184 S920 -49 1120 98"/>
+    <path d="M-20 236 C240 194 440 283 663 186 S920 -42 1120 104"/>
+    <path d="M-20 238 C240 198 440 280 663 188 S920 -35 1120 110"/>
+    <path d="M-20 240 C240 202 440 277 663 190 S920 -28 1120 116"/>
+    <path d="M-20 242 C240 206 440 274 663 192 S920 -21 1120 122"/>
+    <path d="M-20 244 C240 210 440 271 663 194 S920 -14 1120 128"/>
+    <path d="M-20 246 C240 214 440 268 663 196 S920 -7 1120 134"/>
+    <path d="M-20 248 C240 218 440 265 663 198 S920 0 1120 140"/>
+    <path d="M-20 250 C240 222 440 262 663 200 S920 7 1120 146"/>
+    <path d="M-20 252 C240 226 440 259 663 202 S920 14 1120 152"/>
+    <path d="M-20 254 C240 230 440 256 663 204 S920 21 1120 158"/>
+    <path d="M-20 256 C240 234 440 253 663 206 S920 28 1120 164"/>
+    <path d="M-20 258 C240 238 440 250 663 208 S920 35 1120 170"/>
+    <path d="M-20 260 C240 242 440 247 663 210 S920 42 1120 176"/>
+    <path d="M-20 262 C240 246 440 244 663 212 S920 49 1120 182"/>
+    <path d="M-20 264 C240 250 440 241 663 214 S920 56 1120 188"/>
+    <path d="M-20 266 C240 254 440 238 663 216 S920 63 1120 194"/>
+    <path d="M-20 268 C240 258 440 235 663 218 S920 70 1120 200"/>
+    <path d="M-20 270 C240 262 440 232 663 220 S920 77 1120 206"/>
+    <path d="M-20 272 C240 266 440 229 663 222 S920 84 1120 212"/>
+    <path d="M-20 274 C240 270 440 226 663 224 S920 91 1120 218"/>
+    <path d="M-20 276 C240 274 440 223 663 226 S920 98 1120 224"/>
+    <path d="M-20 278 C240 278 440 220 663 228 S920 105 1120 230"/>
+    <path d="M-20 280 C240 282 440 217 663 230 S920 112 1120 236"/>
+    </g>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="54" y="64" font-size="16" letter-spacing="3.5" font-weight="600" fill="#79eadc">MD HASANUL HAQUE RUMMAN</text>
+      <text x="50" y="132" font-size="64" letter-spacing="-2" font-weight="700" fill="#f6fbff">Hi, I’m Rumman<tspan fill="#61e6d4">.</tspan></text>
+      <text x="54" y="175" font-size="25" fill="#d3e5fd">Android  ·  Machine learning  ·  Web development</text>
+    </g>
+  </g>
+</svg>
