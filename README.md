@@ -58,7 +58,7 @@ Fomo stores forecasts in Room. When you revisit a city, the app can show saved c
 </td>
 <td width="50%" valign="top">
 
-### [PetBondhu](https://github.com/Rumman201/Pet-Shop-Web)
+### [Pet Shop](https://github.com/Rumman201/Pet-Shop-Web)
 
 Pet owners can shortlist animals, apply for adoption, shop for supplies and book veterinary visits. Staff can review requests and manage appointments.
 
